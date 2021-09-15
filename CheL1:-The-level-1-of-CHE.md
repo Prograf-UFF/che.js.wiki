@@ -52,9 +52,9 @@ All of the relation methods are enhanced by the new information at level 1.
 
 # Integrity
 - checkConnectedTableSize()
- - check if the amount of items in the _tableConnected array is equal to the amount of vertices of the mesh.
+  - check if the amount of items in the _tableConnected array is equal to the amount of vertices of the mesh.
 - checkOppositeTableSize()
- - checks if the amount of items in the _tableOpposite array is equal to the amount of half-edges in the system.
+  - checks if the amount of items in the _tableOpposite array is equal to the amount of half-edges in the system.
 - checkOpposites()
   - checks if all half-edges and their opposites are correct, i.e. if the opposite half-edge of a half-edge opposite is itself.
 - checkOrientation()
