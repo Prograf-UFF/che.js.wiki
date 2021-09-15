@@ -33,8 +33,8 @@ The methods that find the star of something related to a vertex benefits from th
 
 # Integrity
 - checkEdgeHalfEdge()
- - Checks if all the edges in the _edgeMap are referenced by valid half edges.
+  - Checks if all the edges in the _edgeMap are referenced by valid half edges.
 - checkValidVertexHalfEdge()
- -Checks if all vertex half edges are valid half-edge values.
+  - Checks if all vertex half edges are valid half-edge values.
 - checkVertexfHalfEdgeTable()
- - checks if the amount of elements on the _tableVertexHalfEdge is equal to the amount of vertices in the mesh
+  - checks if the amount of elements on the _tableVertexHalfEdge is equal to the amount of vertices in the mesh
